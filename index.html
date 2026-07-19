@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VidaPlena Corretora de Saúde</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f7fa;
+    color:#333;
+}
+
+header{
+    background:#0b6fa4;
+    color:#fff;
+    padding:20px 10%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+header h1{
+    font-size:28px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-weight:bold;
+}
+
+.hero{
+    background:linear-gradient(rgba(11,111,164,.85),rgba(11,111,164,.85)),url("https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1600&q=80");
+    background-size:cover;
+    background-position:center;
+    color:white;
+    text-align:center;
+    padding:100px 20px;
+}
+
+.hero h2{
+    font-size:42px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:20px;
+    margin-bottom:30px;
+}
+
+.btn{
+    background:#28a745;
+    color:white;
+    padding:15px 30px;
+    text-decoration:none;
+    border-radius:6px;
+    font-weight:bold;
+}
+
+section{
+    padding:70px 10%;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,.1);
+}
+
+.card h3{
+    color:#0b6fa4;
+    margin-bottom:15px;
+}
+
+.formulario{
+    background:white;
+    border-radius:10px;
+    padding:35px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+input,select,textarea{
+    width:100%;
+    padding:12px;
+    margin-top:8px;
+    margin-bottom:18px;
+    border:1px solid #ccc;
+    border-radius:6px;
+}
+
+button{
+    background:#0b6fa4;
+    color:white;
+    border:none;
+    padding:15px 25px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#095780;
+}
+
+footer{
+    background:#0b6fa4;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>VidaPlena Corretora</h1>
+
+<nav>
+<a href="#planos">Planos</a>
+<a href="#vantagens">Vantagens</a>
+<a href="#contato">Contato</a>
+</nav>
+</header>
+
+<section class="hero">
+<h2>Encontre o Plano de Saúde Ideal</h2>
+
+<p>Planos individuais, familiares e empresariais com atendimento personalizado.</p>
+
+<a href="#contato" class="btn">Solicitar Cotação</a>
+
+</section>
+
+<section id="planos">
+
+<h2 style="margin-bottom:30px;">Nossos Planos</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Plano Individual</h3>
+<p>Proteção completa para você com ampla rede credenciada e excelente custo-benefício.</p>
+</div>
+
+<div class="card">
+<h3>Plano Familiar</h3>
+<p>Cuide da saúde da sua família com economia e atendimento de qualidade.</p>
+</div>
+
+<div class="card">
+<h3>Plano Empresarial</h3>
+<p>Soluções para empresas de todos os portes com condições especiais.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="vantagens">
+
+<h2 style="margin-bottom:30px;">Por que escolher nossa corretora?</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>✔ Atendimento Especializado</h3>
+<p>Consultores preparados para encontrar o melhor plano para seu perfil.</p>
+</div>
+
+<div class="card">
+<h3>✔ Diversas Operadoras</h3>
+<p>Compare diferentes opções e escolha a mais adequada às suas necessidades.</p>
+</div>
+
+<div class="card">
+<h3>✔ Suporte Completo</h3>
+<p>Acompanhamento antes, durante e após a contratação.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contato">
+
+<h2 style="margin-bottom:30px;">Solicite uma Cotação</h2>
+
+<div class="formulario">
+
+<form>
+
+<label>Nome</label>
+<input type="text" placeholder="Digite seu nome">
+
+<label>E-mail</label>
+<input type="email" placeholder="Digite seu e-mail">
+
+<label>Telefone</label>
+<input type="tel" placeholder="(00) 00000-0000">
+
+<label>Tipo de Plano</label>
+
+<select>
+<option>Individual</option>
+<option>Familiar</option>
+<option>Empresarial</option>
+</select>
+
+<label>Mensagem</label>
+
+<textarea rows="5" placeholder="Como podemos ajudar?"></textarea>
+
+<button type="submit">Enviar Solicitação</button>
+
+</form>
+
+</div>
+
+</section>
+
+<footer>
+
+<h3>VidaPlena Corretora de Saúde</h3>
+
+<p>📞 (11) 99999-9999</p>
+
+<p>📧 contato@vidaplena.com.br</p>
+
+<p>© 2026 Todos os direitos reservados.</p>
+
+</footer>
+
+</body>
+</html>
